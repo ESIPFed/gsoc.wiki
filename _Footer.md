@@ -1,1 +1,1 @@
-Application Template based on https://github.com/plasma-umass/GSoC/wiki/Application-Template/_edit
+ESIP GSoC Template based on https://github.com/plasma-umass/GSoC/
