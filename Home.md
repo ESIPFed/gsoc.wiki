@@ -1,1 +1,5 @@
-Welcome to the GSoC wiki!
+
+[Application Template]
+[Ideas]
+
+More about ESIP: esipfed.org
