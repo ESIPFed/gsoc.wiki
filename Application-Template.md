@@ -1,4 +1,4 @@
-Please use the following application template when applying to our Google Summer of Code organization. <a href="esipfed.org/contact"> Contact us </a> if you have any questions, or if you want advice on your proposal.
+Please use the following application template when applying to our Google Summer of Code organization. Contact us (lab@esipfed.org) if you have any questions, or if you want advice on your proposal. 
 
 **Tags:**  Please tag your application **"ESIP"** and designate a sub-organizations e.g. **"NASA"** based on the organization of your potential mentor. 
 
@@ -11,6 +11,7 @@ Please use the following application template when applying to our Google Summer
 5. Link to your webpage / blog / github, etc.:
 
 **Part 2. Your motivation and prior experience**
+_limit answers to 100 words_
 
 1. What motivated you to apply to GSoC and what would you like to get out of this experience?
 2. Describe your previous coding experience and why you think it will help you successfully complete your GSoC project.  Experience may come from work, school, open source projects, prior GSoC, or elsewhere.
@@ -25,3 +26,5 @@ Please use the following application template when applying to our Google Summer
 3. Give a timeline or schedule that explains how you plan to complete your proposed project.  Be as specific as possible, and include goals along the way. Be sure to specify at least one midterm objective.
 4. How will you ensure that your contribution will be understandable and maintainable after GSoC ends?
 5. Will you have any other time commitments, such as school, work, another job, planned vacation, etc. between May 14, 2018 and August 14, 2018?
+
+Submit your application as a PDF to lab@esipfed.org. In the subject line, add: GSoC + proposed project title. 
