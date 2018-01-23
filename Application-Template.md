@@ -27,5 +27,3 @@ _limit answers to 100 words_
 3. Give a timeline or schedule that explains how you plan to complete your proposed project.  Be as specific as possible, and include goals along the way. Be sure to specify at least one midterm objective.
 4. How will you ensure that your contribution will be understandable and maintainable after GSoC ends?
 5. Will you have any other time commitments, such as school, work, another job, planned vacation, etc. between May 14, 2018 and August 14, 2018?
-
-Submit your application as a PDF to lab@esipfed.org. In the subject line, add: GSoC + proposed project title. 
