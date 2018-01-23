@@ -20,6 +20,7 @@ _limit answers to 100 words_
 5. Describe your working style.  For example, do you enjoy working in a group, or do you prefer to work on your own?  When you run into a problem, do you work out the solution on your own, or do you seek out guidance from others? etc.
 
 **Part 3. Your project proposal**
+_limit answers to 100 words_
 
 1. Which project are you proposing to work on?
 2. Provide a high-level description of your project proposal. Do you plan to use any particular libraries, languages, etc?  Briefly describe your proposed project’s architecture.
