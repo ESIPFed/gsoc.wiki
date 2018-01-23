@@ -1,7 +1,7 @@
 Please use the following application template when applying to our Google Summer of Code organization. <a href="esipfed.org/contact"> Contact us </a> if you have any questions, or if you want advice on your proposal.
 
 **Tags**
-Please tag your application _ESIP_ and designate a _sub-organizations_ e.g. _NASA_ based on the organization of your mentor. 
+Please tag your application **"ESIP"** and designate a sub-organizations e.g. **"NASA"** based on the organization of your potential mentor. 
 
 **Part 1. Your general information**
 
