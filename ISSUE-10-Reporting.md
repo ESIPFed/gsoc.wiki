@@ -10,10 +10,9 @@ ESIP PoC: [Annie Bryant Burgess](https://github.com/abburgess)
 Previous Action Items : None
 
 Weekly Activity:
-1. Started upgrading the nutch code base.
-1. Updated crawldb to some extent.
-1. Since it was the beginning of the update lots of time was taken to study the changes.
-1. Commits : Updating crawldb : part01
+1. a
+1. b
+1. c
 
 Next Week’s agenda : TBD
 
