@@ -23,7 +23,7 @@ Weekly Activity:
 
 Next Week’s agenda :
 1. Run the examples of the **examples** module;
-2. The used with ENVI datasets;
+2. Get used with ENVI datasets;
 3. Discuss how orbital imagery can be used within project scope;
 4. Analyze the [Classifier Callback](https://github.com/capstone-coal/pycoal/issues/122) issue and figure out how to colaborate.
 
