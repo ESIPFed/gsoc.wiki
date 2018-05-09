@@ -14,10 +14,11 @@ Weekly Activity:
 2. Walked around the source code as much as the mailing list timeline to get familiar with the coding standards and workflow used within COAL project;
 3. Put the project's testing toolkit (nosetests and Travis) into my study list;
 4. I've also seen [this](https://groups.google.com/d/topic/coal-capstone/EO9LgYYahAY/discussion) discussion about feature extraction over very high-dimensionality data and pointed out a potential algorithm to tackle the issue;
-5. Probed the threads related to Neural Networks and found those ones which I can use as resource in the project's scope: 
-5.1 https://github.com/capstone-coal/pycoal/commit/3f58209288891d25e10a197c3f1a10c4b13ff7d4
-5.2 https://groups.google.com/d/topic/coal-capstone/Zb3Zvce_-Ig/discussion
-5.3 https://groups.google.com/d/topic/coal-capstone/82kqDt9lPAs/discussion
+5. Probed the threads related to Neural Networks and found those ones which I can use as resource in the project's scope:
+* https://github.com/capstone-coal/pycoal/commit/3f58209288891d25e10a197c3f1a10c4b13ff7d4
+* https://groups.google.com/d/topic/coal-capstone/Zb3Zvce_-Ig/discussion
+* https://groups.google.com/d/topic/coal-capstone/82kqDt9lPAs/discussion
+
 6. Also have read [this](https://groups.google.com/forum/#!topic/coal-capstone/MpNIhaXzl1s/discussion) interview to better understand the nontechnical aspects of the project, a good resource to become less layperson;
 7. Probing the Issues page I found that the Classifier Callback would be the natural issue to solve, as the user will use this feature to choose the desired classification algorithm, mine included. I think this is also a good opportunity to get used to the source code and learn to perform the sanity tests workflow.
 
