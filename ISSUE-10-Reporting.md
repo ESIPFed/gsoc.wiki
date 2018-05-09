@@ -32,4 +32,5 @@ Blockers/Problem Issues:
 
 None yet.
 
-Mentor’s comments :
+Mentor’s comments : 
+Things are going well... I am looking forward to Evandro taking on [Classifier Callback](https://github.com/capstone-coal/pycoal/issues/122) next week.
