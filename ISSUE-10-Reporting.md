@@ -34,3 +34,31 @@ None yet.
 
 Mentor’s comments : 
 Things are going well... I am looking forward to Evandro taking on [Classifier Callback](https://github.com/capstone-coal/pycoal/issues/122) next week.
+
+## Weeks 2, 3: Community Bonding Period(01th May – 13th May)
+
+Previous Action Items :
+1. Run the examples of the **examples** module;
+2. Get used with ENVI datasets;
+3. Discuss how orbital imagery can be used within project scope;
+4. Analyze the [Classifier Callback](https://github.com/capstone-coal/pycoal/issues/122) issue and figure out how to colaborate.
+
+Weekly Activity:
+1. Tried to run the code of [Usage](https://capstone-coal.github.io/docs#usage) section of the Documentation Page to reproduce the same outcomes; got many issues. Also have ran the [example_mineral.py](https://github.com/capstone-coal/pycoal/blob/master/examples/example_mineral.py) code, successfully, but it took more time than expected and right now execution time is about 87h, unfinished;
+2. After reading some docs (e.g. [ENVI Image Files](http://www.harrisgeospatial.com/docs/ENVIImageFiles.html) , [ENVI Header Files](http://www.harrisgeospatial.com/docs/enviheaderfiles.html)) and fetching many datasets at the *AVIRIS Data Portal*, got the feeling of the main features of the ENVI format such as the layout of the file's structure, interpolation methods and (no) compression;
+3. It was agreed that we are going to start working with some of the AVIRIS and AVIRIS-NG flightlines that have some temporal and spatial coverage overlap, but Lewis will also look for a suitable orbital ENVI imagery.
+4. Due to the complications while running through datasets, there was few time to perform the necessary tests to evaluate an eventual change of the mineral API. I'll talk to Lewis to grab some smaller dataset such that I can perform the sanity tests of coming changes.
+
+Next Week’s agenda :
+1. Grab a smaller dataset to be able to run and evaluate all available classification algorithms after the ISSUE-122 changes;
+2. Talk to Lewis about a good region of study with a good spatiotemporal overlap and fetch it;
+3. Perform activities of the 1st coding week of the project proposal, namely:
+* Get remote sensed imagery of the same source acquired at different dates, which have all at least one common region;
+* Use a shapefile to precisely specify a region to be clipped in all images (optional if all provided images have the exact same boundaries);
+* Create a "daily basis" mosaic for those (possibly complementary) images that have more than one record within a day and overlapping regions.
+
+Blockers/Problem Issues:
+1. The time spent trying to make things work was expensive but, being optimistic, it was good to understand the usage of the library and the computer resources constraints;
+2. It'll be very important to work ,at first, with a smaller scenario, under the risk of being unable to perform the sanity tests in a reasonable time.
+
+Mentor’s comments :
