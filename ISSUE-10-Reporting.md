@@ -46,7 +46,7 @@ Previous Action Items :
 Weekly Activity:
 1. Tried to run the code of [Usage](https://capstone-coal.github.io/docs#usage) section of the Documentation Page in order to reproduce the same outcomes; got many issues. Also have ran the [example_mineral.py](https://github.com/capstone-coal/pycoal/blob/master/examples/example_mineral.py) code, successfully, but it took more time than expected and right now execution time is about 87h, unfinished;
 2. After reading some docs (e.g. [ENVI Image Files](http://www.harrisgeospatial.com/docs/ENVIImageFiles.html) , [ENVI Header Files](http://www.harrisgeospatial.com/docs/enviheaderfiles.html)) and fetching many datasets at the *AVIRIS Data Portal*, got the feeling of the main features of the ENVI format such as the layout of the files' structure, interpolation methods and (no) compression;
-3. It was agreed that we are going to start working with some of the AVIRIS and AVIRIS-NG flightlines that have some temporal and spatial coverage overlap, but Lewis will also look for a suitable orbital ENVI imagery.
+3. It was agreed that we are going to start working with some of the AVIRIS and AVIRIS-NG flightlines that have some temporal and spatial coverage overlap, but Lewis will also look for a suitable orbital ENVI imagery;
 4. Due to the complications while running through datasets, there was few time to perform the necessary tests to evaluate an eventual change of the mineral API. I'll talk to Lewis to grab some smaller dataset such that I can perform the sanity tests of coming changes.
 
 Next Week’s agenda :
@@ -58,7 +58,7 @@ Next Week’s agenda :
 * Create a "daily basis" mosaic for those (possibly complementary) images that have more than one record within a day and overlapping regions.
 
 Blockers/Problem Issues:
-1. The time spent trying to make things work was expensive but, being optimistic, it was good to understand the usage of the library and the computer resources constraints;
-2. It'll be very important to work ,at first, with a smaller scenario, under the risk of being unable to perform the sanity tests in a reasonable time.
+1. The time spent trying to make things work was expensive but, being optimistic, it was good for understanding the usage of the library as much as the computer resources constraints;
+2. It'll be very important to work, at first, with a smaller scenario, under the risk of being unable to perform the sanity tests in a reasonable time.
 
 Mentor’s comments :
