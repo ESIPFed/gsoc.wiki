@@ -5,7 +5,9 @@ Student: [Evandro Carrijo](https://github.com/EvandroCT)
 Mentor: [Lewis John McGibbney](https://github.com/lewismc)
 ESIP PoC: [Annie Bryant Burgess](https://github.com/abburgess)
 
-## Week 1: Community Bonding Period(23th April – 30th April)
+# Community Bonding Period
+
+## Week 1 (23th April – 30th April)
 
 Previous Action Items : None
 
@@ -35,7 +37,7 @@ None yet.
 Mentor’s comments : 
 Things are going well... I am looking forward to Evandro taking on [Classifier Callback](https://github.com/capstone-coal/pycoal/issues/122) next week.
 
-## Weeks 2, 3: Community Bonding Period(01th May – 13th May)
+## Weeks 2, 3 (1st May – 13th May)
 
 Previous Action Items :
 1. Run the examples of the **examples** module;
@@ -62,3 +64,35 @@ Blockers/Problem Issues:
 2. It'll be very important to work, at first, with a smaller scenario, under the risk of being unable to perform the sanity tests in a reasonable time.
 
 Mentor’s comments :
+
+# Coding Period
+
+## Week 1 (14th May – 20th May)
+
+Previous Action Items :
+1. Grab a smaller dataset to be able to run and evaluate all available classification algorithms after the ISSUE-122 changes;
+2. Talk to Lewis about a good region of study with a good spatiotemporal overlap and fetch it;
+3. Perform activities of the 1st coding week of the project proposal, namely:
+* Get remote sensed imagery of the same source acquired at different dates, which have all at least one common region;
+* Use a shapefile to precisely specify a region to be clipped in all images (optional if all provided images have the exact same boundaries);
+* Create a "daily basis" mosaic for those (possibly complementary) images that have more than one record within a day and overlapping regions.
+
+Weekly Activity:
+1. Downloaded [ang20150914t171542](https://avirisng.jpl.nasa.gov/aviris_locator/y15_RGB/ang20150914t171542_RGB.jpeg) flight line and was able to run [example_mineral.py](https://github.com/capstone-coal/pycoal/blob/master/examples/example_mineral.py) on it with *in_memory* flag set to True;
+2. Researching some possible regions with some spatial overlapping and different dates, there's no much choices to work with.
+Following, some considerations about what I found:
+* Firstly, as the available flight scenes with space overlapping and different dates were not conceived to cover the exact same area, the effective overlapping areas we could use to extract pixels' time-series are very reduced.
+* Work with time-series mean to classify targets that have a minimal temporal signature, like vegetation (e.g. croplands, pasturelands) or the so called "change-detection" (e.g. deforestation, increase of methane concentration, land use change). If we are going to reduce the scope of analysis to these type of targets, the number of available areas with a reasonable temporal consistency are yet more reduced. It would be easier if we aim vegetation targets in that the seasonal aspects of them could be discriminated, assuming the use/cover won't change through time and we could use a static reference map to label the training pixels' time-series. In other hand, working with change-detection is more complicated in the sense of labeling the ground-truth samples, because we have to analise a span of time to label the training samples, not to mention the unbalancing between changing and non changing pixels. If I'm not wrong, I think this kind of analysis were not performed by the JPL folk yet just because analysis in time were not at the project's scope.
+* If we consider to choose a small available region of study (as a proof of concept) with a reasonable time resolution and generate time-series from it's pixels, our RNN classifier will be constrained to work only within that region, which is the only area that have the same distribution of pixel's timestamps for all the time-series inside of it.
+* I think that working with AVIRIS data through time would only make sense if there's predictable repeat period of observations and big overlapping areas. That would be feasible by properly scheduling AVIRIS flight lines to meet those restrictions, which is not the case of the available flights. Also, I don't know if the aforementioned targets would fit the COAL's projects goals.
+
+3. After some discussion with my mentor, it was decided that we'll dismiss time dimension but still taking LSTM into account. Instead of using it through time we could use it with the bands through spectral dimension. This approach can work as well as if it were applied to temporal dimension because what really matter to RNNs is the order relationship between observations and, in case of spectra, it matters. That suits very well to AVIRIS dataset which has a very good spectral consistency but poor temporal one. Beside of that, working only with spectra we can compare it with SAM "shoulder-to-shoulder".
+
+Next Week’s agenda :
+Considering the proposal-shift, next week's agenda has changed. Instead of transforming mosaics into time-cubes and normalizing them, I'm going to grab some ground truth pixels and get some statistical parameters of them in order to create a healthy (balanced) training dataset. A data augmentation method can be performed in order to increase number of less representative sub-samples. Also, a normalization strategy is going to be studied.
+
+Blockers/Problem Issues:
+
+Beside the issues aforementioned, I had to stay away for some days due to an unpredictable travel. This forced me to push the ISSUE-122 to the next week's agenda.
+
+Mentor’s comments : 
