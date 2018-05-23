@@ -52,7 +52,7 @@ Weekly Activity:
 4. Due to the complications while running through datasets, there was few time to perform the necessary tests to evaluate an eventual change of the mineral API. I'll talk to Lewis to grab some smaller dataset such that I can perform the sanity tests of coming changes.
 
 Next Week’s agenda :
-1. Grab a smaller dataset to be able to run and evaluate all available classification algorithms after the ISSUE-122 changes;
+1. Grab a smaller dataset to be able to run and evaluate all available classification algorithms after the [ISSUE-122](https://github.com/capstone-coal/pycoal/issues/122) changes;
 2. Talk to Lewis about a good region of study with a good spatiotemporal overlap and fetch it;
 3. Perform activities of the 1st coding week of the project proposal, namely:
 * Get remote sensed imagery of the same source acquired at different dates, which have all at least one common region;
@@ -70,7 +70,7 @@ Mentor’s comments :
 ## Week 1 (14th May – 20th May)
 
 Previous Action Items :
-1. Grab a smaller dataset to be able to run and evaluate all available classification algorithms after the ISSUE-122 changes;
+1. Grab a smaller dataset to be able to run and evaluate all available classification algorithms after the [ISSUE-122](https://github.com/capstone-coal/pycoal/issues/122) changes;
 2. Talk to Lewis about a good region of study with a good spatiotemporal overlap and fetch it;
 3. Perform activities of the 1st coding week of the project proposal, namely:
 * Get remote sensed imagery of the same source acquired at different dates, which have all at least one common region;
@@ -94,6 +94,6 @@ Considering the proposal-shift, next week's agenda has changed. Instead of trans
 
 Blockers/Problem Issues:
 
-Beside the issues aforementioned, I had to stay away for some days due to an unpredictable travel. This forced me to push the ISSUE-122 to the next week's agenda.
+Beside the issues aforementioned, I had to stay away for some days due to an unpredictable travel. This forced me to push the [ISSUE-122](https://github.com/capstone-coal/pycoal/issues/122) to the next week's agenda.
 
 Mentor’s comments : 
