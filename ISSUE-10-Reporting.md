@@ -89,6 +89,7 @@ Following, some considerations about what I found:
 3. After some discussion with my mentor, it was decided that we'll dismiss time dimension but still taking LSTM into account. Instead of using it through time we could use it with the bands through spectral dimension. This approach can work as well as if it were applied to temporal dimension because what really matter to RNNs is the order relationship between observations and, in case of spectra, it matters. That suits very well to AVIRIS dataset which has a very good spectral consistency but poor temporal one. Beside of that, working only with spectra we can compare it with SAM "shoulder-to-shoulder".
 
 Next Week’s agenda :
+
 Considering the proposal-shift, next week's agenda has changed. Instead of transforming mosaics into time-cubes and normalizing them, I'm going to grab some ground truth pixels and get some statistical parameters of them in order to create a healthy (balanced) training dataset. A data augmentation method can be performed in order to increase number of less representative sub-samples. Also, a normalization strategy is going to be studied.
 
 Blockers/Problem Issues:
