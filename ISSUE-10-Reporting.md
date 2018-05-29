@@ -97,3 +97,27 @@ Blockers/Problem Issues:
 Beside the issues aforementioned, I had to stay away for some days due to an unpredictable travel. This forced me to push the [ISSUE-122](https://github.com/capstone-coal/pycoal/issues/122) to the next week's agenda.
 
 Mentor’s comments : 
+
+## Week 2 (21th May – 27th May)
+
+Previous Action Items :
+1. [ISSUE-122](https://github.com/capstone-coal/pycoal/issues/122);
+2. Grab ground truth pixels and get some statistical parameters of them in order to create a healthy (balanced) training dataset;
+3. A data augmentation method can be performed in order to increase number of less representative subsamples;
+4. Study a normalization strategy.
+
+Weekly Activity:
+1. [Pull request to address ISSUE-122](https://github.com/capstone-coal/pycoal/pull/154);
+2. I've planned a way to pick some reliable labeled pixels in case of lack of ground truth examples. The idea is to classify many regions with SAM and select only the pixels' classifications that has a high degree of confidence and start training over them.
+
+Next Week’s agenda :
+
+1. Ensure the availability of training points and normalize them;
+2. If there is time, perform some statistical analyses to get the status of the training dataset;
+3. A data augmentation method can be performed in order to increase number of less representative subsamples.
+
+Blockers/Problem Issues:
+
+As ground truth samples are not available yet, there was no possible to perform the items #2 and #3 of *Previous Action Items*, but, there's still enough time to finish the first midterm objective due to the absence of some activities of the original agenda. 
+
+Mentor’s comments : 
