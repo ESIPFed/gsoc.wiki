@@ -118,6 +118,49 @@ Next Week’s agenda :
 
 Blockers/Problem Issues:
 
-As ground truth samples are not available yet, there was no possible to perform the items #2 and #3 of *Previous Action Items*, but, there's still enough time to finish the first midterm objective due to the absence of some activities of the original agenda. 
+As ground truth samples are not available yet, it was no possible to perform the items #2 and #3 of *Previous Action Items*, but, there's still enough time to finish the first midterm objective due to the absence of some activities of the original agenda. 
+
+Mentor’s comments : 
+
+## Week 3 (28th May – 3rd June)
+
+Previous Action Items :
+1. Ensure the availability of training points and normalize them;
+2. If there is time, perform some statistical analyses to get the status of the training dataset;
+3. A data augmentation method can be performed in order to increase number of less representative subsamples.
+
+Weekly Activity:
+1. I've hacked Pycoal's mineral API in order to create a 'score' image, that is, to store the SAM's confidence value of each classified pixel. After that we can use the pixels' scores as a reference to prune unreliable pixels and pick only those with values above a confidence threshold to be the training pixels. This way, by managing threshold, we could customize the number of training samples of each considered class and therefore be able to balance the training dataset.
+2. The above approach was issued with [ang20150914t171542](https://avirisng.jpl.nasa.gov/aviris_locator/y15_RGB/ang20150914t171542_RGB.jpeg) for sake of tests. Some statistical calculations were performed and I found that there's a huge imbalance among classes of USGS Spectral library v6 within that scene;
+3. [Update on Pull request to address ISSUE-122](https://github.com/capstone-coal/pycoal/pull/154);
+
+Next Week’s agenda :
+
+1. As we are waiting for some feedback from the JPL scientific team regarding the availability of ground-truth labels, it will be needed to find out how we could use those potential datasets.
+2. Concurrently run the approach developed in this week to the wider ang20150420t182050 scene and use it as a baseline to our classification benchmarks.
+
+Blockers/Problem Issues:
+
+Mentor’s comments : 
+
+## Week 4 (4th June – 10th June)
+
+Previous Action Items :
+1. As we are waiting for some feedback from the JPL scientific team regarding the availability of ground-truth labels, it will be needed to find out how we could use those potential datasets.
+2. Concurrently run the approach developed in this week to the wider ang20150420t182050 scene and use it as a baseline to our classification benchmarks.
+
+Weekly Activity:
+1. We've receive the JPL scientific team feedback. Among other options, they recommended us to take a look at some older datasets (e.g. Indian Pines, Cuprite, DC Mall) but, as stated, they are old and available ground truths were gathered and compiled using other libraries than USGS Spectral Library v6 or v7. After a wide survey, I discovered that there's no AVIRIS ground truth datasets which use the same standard Pycoal's spectral libraries. Considering that adapting other non-standard spectral libraries isn't the focus of this work, it was decided that the former training samples selection approach will be used instead. 
+2. After more than 60 hours of execution the scored, classified and rgb images of the ang20150420t182050 scene were successfully processed.
+3. A wide analysis were performed onto created images and it was found that some classes are extremely abundant while other have very few samples. Also, there's some classes which have an inherent less SAM's confidence values than others within the same scene and that som regions show much confusion.
+4. As a proof of concept, it was decided, for now, that the classifier will restrict the spectral space for only one class, that is, a binary classifier specialized in identifying some important classes such as Schwertmannite or Goethite. This due to the lack of sizable number of training sample candidates for most of the classes considered by the library.
+5. A prune has been performed to cut of all Schwertmannite points with score below 0.85, what yielded 
+118181 training samples for that class. Other 118181 non Schwertmannite training points were draw from the remaining points (without prune).
+
+Next Week’s agenda :
+
+1. Prepare chosen data points in order to start modeling, training and performing sensitivity analysis.
+
+Blockers/Problem Issues:
 
 Mentor’s comments : 
