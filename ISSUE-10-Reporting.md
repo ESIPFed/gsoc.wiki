@@ -137,7 +137,7 @@ Weekly Activity:
 Next Week’s agenda :
 
 1. As we are waiting for some feedback from the JPL scientific team regarding the availability of ground-truth labels, it will be needed to find out how we could use those potential datasets.
-2. Concurrently run the approach developed in this week to the wider ang20150420t182050 scene and use it as a baseline to our classification benchmarks.
+2. Concurrently run the approach developed this week to the wider ang20150420t182050 scene and use it as a baseline to our classification benchmarks.
 
 Blockers/Problem Issues:
 
