@@ -147,7 +147,7 @@ Mentor’s comments :
 
 Previous Action Items :
 1. As we are waiting for some feedback from the JPL scientific team regarding the availability of ground-truth labels, it will be needed to find out how we could use those potential datasets.
-2. Concurrently run the approach developed in this week to the wider ang20150420t182050 scene and use it as a baseline to our classification benchmarks.
+2. Concurrently run the approach developed this week to the wider ang20150420t182050 scene and use it as a baseline to our classification benchmarks.
 
 Weekly Activity:
 1. We've receive the JPL scientific team feedback. Among other options, they recommended us to take a look at some older datasets (e.g. Indian Pines, Cuprite, DC Mall) but, as stated, they are old and available ground truths were gathered and compiled using other libraries than USGS Spectral Library v6 or v7. After a wide survey, I discovered that there's no AVIRIS ground truth datasets which use the same standard Pycoal's spectral libraries. Considering that adapting other non-standard spectral libraries isn't the focus of this work, it was decided that the former training samples selection approach will be used instead. 
