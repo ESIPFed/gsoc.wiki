@@ -191,7 +191,7 @@ Previous Action Items :
 1. Sensitivity Analysis.
 
 Weekly Activity:
-1. Created [this fork](https://github.com/evandroct/dl-generalize) in order to generalize the code and documentation to work not only with time-series, but with any kind of features throughout the rasters' layers, treating them as sequences regardless theirs nature. The repository contains the data points selected in past weeks as much as the instructions necessary to reproduce the same procedures I used to evaluate the first version of the model. 
+1. Created [this fork](https://github.com/evandroct/dl-generalize) in order to generalize the code and documentation to work not only with time-series, but with any kind of features throughout the rasters' layers, treating them as sequences regardless their nature. The repository contains the data points selected in past weeks as much as the instructions necessary to reproduce the same procedures I used to evaluate the first version of the model. 
 2. Got 96.44% accuracy after training 29 epochs.
 3. Currently running the predict phase to generate the classified map of the example scene.
 
