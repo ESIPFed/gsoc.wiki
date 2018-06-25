@@ -154,13 +154,33 @@ Weekly Activity:
 2. After more than 60 hours of execution, the scored, classified and rgb images of the ang20150420t182050 scene were successfully processed.
 3. A wide analysis were performed onto created images and it was found that some classes are extremely abundant while other have very few samples. Also, there's some classes which inherently have less SAM's confidence values than others within the same scene and that some sites show much confusion.
 4. As a proof of concept, it was decided, for now, that the classifier will restrict the spectral space for only one class, that is, a binary classifier specialized in identifying some important classes such as Schwertmannite or Goethite. This due to the lack of a sizable number of training sample candidates for most of the classes considered by the library.
-5. A prune has been performed to cut of all Schwertmannite points with score below 0.85, what yielded 
-118181 training samples for that class. Other 118181 non Schwertmannite training points were draw from the remaining points (without prune).
+5. A prune has been performed to cut of all Schwertmannite points with scores below 0.85, what yielded 
+118,181 training samples for that class. Other 118,181 non Schwertmannite training points were draw from the remaining pixels (without prune).
 
 Next Week’s agenda :
 
 1. Prepare chosen data points in order to start modeling, training and performing sensitivity analysis.
 
 Blockers/Problem Issues:
+
+Mentor’s comments : 
+
+## Week 5 (11th June – 17th June)
+
+Previous Action Items :
+1. Prepare chosen data points in order to start modeling, training and performing sensitivity analysis.
+
+Weekly Activity:
+1. First trial to fetch selected pixels'spectra and use them for training a RNN model in Keras. Got many problems.
+2. Fixed issues regarding the affine transformation of the random points drawn to compose the training dataset.
+3. There was selected 45,390 out of 118,181 Schwertmannite points filtered last week; same to non Schwertmannite.
+
+Next Week’s agenda :
+
+1. Sensitivity Analysis
+
+Blockers/Problem Issues:
+
+I've tried to used QGIS 2.18 to perform the random drawing of the 236,362 points but the operation was taking so long and I gave up. Then, I asked a colleague to perform the operation with ArcGIS and it was accomplished in a reasonable time, but, by unknown reasons, many of the layer's features of the ERSI shapefile have lost their geometry field. Because of that (and for sake of performance), I had to filter many of the original points, resulting in a total of 90,780 of Schwertmannite and non-Schwertmannite points.
 
 Mentor’s comments : 
