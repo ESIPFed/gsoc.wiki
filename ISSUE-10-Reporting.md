@@ -220,6 +220,7 @@ Next Week’s agenda:
 1. Continue Sensitivity Analysis
 
 Blockers/Problem Issues:
+
 Ran into performance issues during gdal_calc and  gdal_polygonize phases. 
 
 Mentor’s comments : 
