@@ -221,6 +221,6 @@ Next Week’s agenda:
 
 Blockers/Problem Issues:
 
-Ran into performance issues during gdal_calc and  gdal_polygonize phases. 
+Ran into performance issues during gdal_calc and  gdal_polygonize phases, which took much more time than expected.
 
 Mentor’s comments : 
