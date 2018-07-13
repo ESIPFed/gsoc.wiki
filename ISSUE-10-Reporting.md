@@ -212,7 +212,7 @@ Weekly Activity:
 1. After conclusion of whole scene classification, taking a first look, we can see a lot of commission error, comparing with the map produced by SAM for the same area. This is probably due to the lack of a proper balancing of the non-Schwertmannite subsamples. 
 2. It looks like the training dataset selection is the most critical part of the sensitivity analysis. There's need to perform some data balancing in order to inspect the impact it has on predict.
 3. A binary raster was produced for each class present in the scene using the following command:
-`while read -r line; do gdal_calc.py --NoDataValue=-50 --type=Float32 -A ang20150420t182050_corr_v1e_img_class.img --overwrite --outfile="masks/$line.tif" --calc="A==$line"; done < classes` (where 'classes' is a file containing the list of classes's ids)
+`while read -r line; do gdal_calc.py --NoDataValue=-50 --type=Float32 -A ang20150420t182050_corr_v1e_img_class.img --overwrite --outfile="masks/$line.tif" --calc="A==$line"; done < classes` (where 'classes' is a file containing the list of classes' ids)
 4. Call *gdal_polygonize* for each file created in last step aiming to delimitate regions where to draw training points of each class: `while read -r line; do gdal_polygonize.py -f "ESRI Shapefile" masks/$line.tif -mask masks/$line.tif masks/$line.shp; done < classes`
 
 Next Week’s agenda:
