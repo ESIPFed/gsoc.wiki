@@ -224,3 +224,22 @@ Blockers/Problem Issues:
 Ran into performance issues during gdal_calc and  gdal_polygonize phases, which took much more time than expected.
 
 Mentor’s comments : 
+
+## Week 8 (2nd July – 8th July)
+
+Previous Action Items :
+1. Continue Sensitivity Analysis
+
+Weekly Activity:
+1. With all geometries in hand, I've used QGIS algorithms in order to try to draw 100 random points inside the polygons created last week, one class at a time. Got a number of problems and this strategy proved to be unfeasible. Firstly, it was hard to grant a one-to-one relation between drew points. Secondly, the operation consumes a huge amount of time when there are many polygons within the same class and QGIS stopped to respond.
+2. The failure of the last strategy to efficiently draw the same number of points for all non-Schwertmannite classes lead me to come up with another approach. First, it was decided to clip the example scene to a smaller site, for sake of performance but without loss of generality. Second, I used the "Regular Points" QGIS's algorithm to pin one point at the center of every pixel os the scene in order to grant a one-to-one relation between drawn points and the raster's pixels. This process has generated a Point shapefile called grid.shp, which is being used in conjunction to the classes' Polygon shapefiles to filter the points that belong to each class. The following command is being casted to perform this operation: `while read -r class; do ogr2ogr -clipsrc masks/$class.shp pts_$class.shp grid.shp; done < classes`
+
+Next Week’s agenda:
+
+1. Continue Sensitivity Analysis
+
+Blockers/Problem Issues:
+
+As pointed in #1, the early approach revealed itself very inefficient. A lot of QGIS "Random Points" algorithm parameterization was performed to yield a good distribution of drawn points, unsuccessfully. The whole trial consume a big amount of time. I'm running into another performance issue to make the intersection between the points of the grid and classes's polygons. To address this, I'll manually run many threads in parallel (one for each class) and create a spatial index to evaluate the performance impact. 
+
+Mentor’s comments : 
