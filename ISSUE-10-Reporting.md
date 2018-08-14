@@ -310,4 +310,6 @@ Weekly Activity:
 
 Blockers/Problem Issues:
 
+Currently the Jupyter Notebook is offline, but it is going to be available within the Pycoal's repository shortly. 
+
 Mentor’s comments :
