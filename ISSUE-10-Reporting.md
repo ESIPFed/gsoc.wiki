@@ -280,7 +280,7 @@ Weekly Activity:
 1. Performed the following PR: [Issue 157-Create a score map](https://github.com/capstone-coal/pycoal/pull/158). This aids for the stratified sampling to build the models.
 2. I've made a great survey trying to discover some sites I could use to increase available number of training samples for Renyolds_Tnl_Sludge and the other classes of interest, through the the guidance of following resources:
 * [https://en.wikipedia.org/wiki/Acid_mine_drainage#North_America](https://en.wikipedia.org/wiki/Acid_mine_drainage#North_America)
-* [https://en.wikipedia.org/wiki/Acid_mine_drainage#North_America](https://en.wikipedia.org/wiki/List_of_Superfund_sites)
+* [https://en.wikipedia.org/wiki/List_of_Superfund_sites](https://en.wikipedia.org/wiki/List_of_Superfund_sites)
 
 I got to try to perform the classification of some AVIRIS and AVIRIS-NG scenes with SAM, but, besides the overhead of clipping the scenes and the performance issues, I couldn't get a number of the desired classes, as expected. There's almost impossible to get the exact sites where have at the same time the desired classes and some overlapping AVIRIS flight lines in a reasonable amount of time.The paucity of some classes make it hard to properly build a model based on supervised learning, regardless if the rare class is the target classe or not.
 
