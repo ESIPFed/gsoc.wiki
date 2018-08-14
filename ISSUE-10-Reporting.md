@@ -243,3 +243,71 @@ Blockers/Problem Issues:
 As pointed in #1, the early approach revealed itself very inefficient. A lot of QGIS "Random Points" algorithm parameterization was performed to yield a good distribution of drawn points, unsuccessfully. The whole trial has consumed a big amount of time. I'm running into another performance issue to make the intersection between the points of the grid and classes's polygons. To address this, I'll manually run many threads in parallel (one for each class) and create a spatial index to evaluate the performance impact. 
 
 Mentor’s comments : 
+
+## Weeks 9, 10 (9th July – 22th July)
+
+Previous Action Items :
+1. Continue Sensitivity Analysis
+
+Weekly Activity:
+1. The strategies to automate the stratified sampling of the training samples didn't work well and I had to make a great research to find an alternative strategy.
+2. After a big while, found an efficient way to achieve my goals. The procedures steps are as follows:
+* Create a Point shapefile with a grid of equally spaced points, each placed right in the center of each image's pixel. This could be accomplished using the "Regular Points" algorithm of QGIS.
+* Now, we have to extract the values from the pixels of the rasters of the classified image and the score image, into the points created in previous step. To do that, I used a QGIS Plugin called Point sampling tool.
+* Create a script that find out all the USGS spectral library (v6) classes spotted in the classified raster and print them into a file. 
+* Sort the points by confidence value in descending order and grab the top 100 of each class, through the following command:
+`!while read -r line; do ogr2ogr -progress -overwrite \
+-sql "SELECT SAMscore,geometry FROM grid_classified WHERE clsUSGSv6=$line ORDER BY SAMscore DESC LIMIT 100" \
+-dialect "sqlite3" data/selected_points/$line.shp grid_classified.shp; done < classes.txt` (where calsses.txt is the list created in previous step and grid_classified.shp is the points whose fields values where extracted from the rasters at the penultimate step).
+* Merge all the points of non-Schwertmannite into a single file; fetch the same amount of points to represent the Schwertmannite class, also getting the most significant scores.
+
+Next Week’s agenda : 
+
+1. Find some AVIRIS scenes that contains, besides Schwertmannite, Reynolds_Tnl_Sludge, Jarosite and Goethite.
+2. Perform the aforementioned steps to make models able to classify these scenes to these classes.
+
+Blockers/Problem Issues:
+
+Mentor’s comments :
+
+## Weeks 11, 12 (23th July – 5th August)
+
+Previous Action Items :
+1. Find some AVIRIS scenes that contains, besides Schwertmannite, Reynolds_Tnl_Sludge, Jarosite and Goethite.
+2. Perform the aforementioned steps to make models able to classify these scenes to these classes.
+
+Weekly Activity:
+1. Performed the following PR: [Issue 157-Create a score map](https://github.com/capstone-coal/pycoal/pull/158). This aids for the stratified sampling to build the models.
+2. I've made a great survey trying to discover some sites I could use to increase available number of training samples for Renyolds_Tnl_Sludge and the other classes of interest, through the the guidance of following resources:
+* [https://en.wikipedia.org/wiki/Acid_mine_drainage#North_America](https://en.wikipedia.org/wiki/Acid_mine_drainage#North_America)
+* [https://en.wikipedia.org/wiki/Acid_mine_drainage#North_America](https://en.wikipedia.org/wiki/List_of_Superfund_sites)
+
+I got to try to perform the classification of some AVIRIS and AVIRIS-NG scenes with SAM, but, besides the overhead of clipping the scenes and the performance issues, I couldn't get a number of the desired classes, as expected. There's almost impossible to get the exact sites where have at the same time the desired classes and some overlapping AVIRIS flight lines in a reasonable amount of time.The paucity of some classes make it hard to properly build a model based on supervised learning, regardless if the rare class is the target classe or not.
+
+3. Nevertheless, the proof-of-concept has worked very well. Not only I was able to build a RNN model capable of accurately distinguish between Schwertmannite and non-Schwertmannite pixels, but also I have a complete workflow used to gather training points and train the model upon them. Even though I've used the Schwertmannite as the canonical example, the developed workflow can be used arbitrarily; that is, one can train a specific model (using the same architecture used with the Schwertmannite example) by inputting a number of points representing the target class and another ones representing its complementary "classes". At the end, the whole procedure will yield a trained model capable of generalize, given the right training points were selected. I'm gonna put all the workflow (selecting, training and predicting) into a Jupyter Notebook as part of the Pycoal documentation.
+
+Next Week’s agenda : 
+
+1. Build final version of the Schwertmannite binary classifier.
+2. Make it available from within Pycoal.
+3. Build final documentation.
+
+Blockers/Problem Issues:
+
+Mentor’s comments :
+
+## Week 13 (6th August – 14th August)
+
+Previous Action Items :
+1. Build final version of the Schwertmannite binary classifier.
+2. Make it available from within Pycoal.
+3. Build final documentation.
+
+Weekly Activity:
+1. Got 99% accuracy by predicting the test dataset for the Schwertmannite classifier and points within the example scene (ang20150420t182050);
+2. Integrated the model to the Pycoal and developed all necessary changes to allow users to make their own models and include them into Pycoal. One can see performed changes in this PR: [Add a new LSTM based classification algorithm #159](https://github.com/capstone-coal/pycoal/pull/159)
+3. Created a tutorial with Jupyter Notebook, to instruct how to perform all the steps from the training samples gathering to the inclusion of the model into Pycoal tree. 
+
+Blockers/Problem Issues:
+
+Mentor’s comments :
